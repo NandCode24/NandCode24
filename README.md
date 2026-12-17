@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 I'm Nand — a CS student who loves building real projects.  <br>💻 I work with Next.js, Firebase, and Python.  <br>🧠 Currently exploring AI/ML and agentic systems.  <br>🚀 Building apps and improving through hackathon projects.  
+👋 I'm Nand — a CS student who loves building real projects.  <br>💻 I work with all web technologies.  <br>🧠 Currently exploring AI/ML and agentic systems.  <br>🚀 Building apps and improving through hackathon projects.  
 
 
 ## 🌐 Socials:
